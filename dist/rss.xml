@@ -1,4 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>zlxFTH&apos;s Blog</title><description>Furry Neptura</description><link>https://zlx.moe/</link><language>zh-CN</language><item><title>备忘</title><link>https://zlx.moe/posts/cheatsheet/</link><guid isPermaLink="true">https://zlx.moe/posts/cheatsheet/</guid><pubDate>Mon, 10 Feb 2025 00:00:00 GMT</pubDate><content:encoded>&lt;pre&gt;&lt;code&gt;# 链接
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>zlxFTH&apos;s Blog</title><description>Furry Neptura</description><link>https://zlx.moe/</link><language>zh-CN</language><item><title>evo-infer</title><link>https://zlx.moe/posts/evo-infer/</link><guid isPermaLink="true">https://zlx.moe/posts/evo-infer/</guid><pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;咕咕嘎嘎&lt;/p&gt;
+</content:encoded></item><item><title>备忘</title><link>https://zlx.moe/posts/cheatsheet/</link><guid isPermaLink="true">https://zlx.moe/posts/cheatsheet/</guid><pubDate>Mon, 10 Feb 2025 00:00:00 GMT</pubDate><content:encoded>&lt;h2&gt;ssh&lt;/h2&gt;
+&lt;pre&gt;&lt;code&gt;# 链接
 ssh -p port root@ip
 # 懒得输入密码了
 ssh-copy-id -i ~/.ssh/id_ed25519.pub -p 2222 root@1.2.3.4
@@ -10,4 +12,28 @@ Host MyServer
     User root
     RemoteForward 7897 127.0.0.1:7897 # 转发代理
 &lt;/code&gt;&lt;/pre&gt;
+&lt;pre&gt;&lt;code&gt;export http_proxy=&quot;http://127.0.0.1:7897&quot;
+export https_proxy=&quot;$http_proxy&quot;
+export HTTP_PROXY=&quot;$http_proxy&quot;
+export HTTPS_PROXY=&quot;$https_proxy&quot;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2&gt;tmux&lt;/h2&gt;
+&lt;p&gt;退出：按 &lt;code&gt;Ctrl-b&lt;/code&gt; 再按 &lt;code&gt;d&lt;/code&gt;&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;tmux ls                    # 查看所有会话
+tmux attach -t xxx         # 恢复指定会话
+tmux kill-session -t xxx   # 结束指定会话
+tmux new -s xxx            # 新建另一个会话
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2&gt;git&lt;/h2&gt;
+&lt;pre&gt;&lt;code&gt;git config --global pager.branch false # 永久关闭 branch 分页
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2&gt;uv&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&quot;https://docs.astral.sh/uv/&quot;&gt;https://docs.astral.sh/uv/&lt;/a&gt;&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;uv venv --python 3.12
+uv pip install ...
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2&gt;zsh-fzf&lt;/h2&gt;
+&lt;p&gt;ctrl + r: 搜索历史命令&lt;/p&gt;
+&lt;p&gt;ctrl + t: 搜索文件（当前目录下）&lt;/p&gt;
+&lt;p&gt;option + c: 搜索目录并跳转（当前目录下）&lt;/p&gt;
 </content:encoded></item></channel></rss>
